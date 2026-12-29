@@ -14,8 +14,8 @@ appliesTo: "Lohix Alerts 1.0 beta with Lohix Core 1.5 beta"
 
 Install in this order. Choose **Install for Admins Only** both times.
 
-1. **Lohix Core 1.5 beta:** [ask Lohix for the link](https://www.lohixsolutions.com/contact-lohixsolutions-salesforcepartner). Wait until it finishes.
-2. **Lohix Alerts 1.0 beta:** [ask Lohix for the link](https://www.lohixsolutions.com/contact-lohixsolutions-salesforcepartner)
+1. **Lohix Core 1.5 beta:** [ask Lohix for the link](https://www.lohixsolutions.com/contact-us). Wait until it finishes.
+2. **Lohix Alerts 1.0 beta:** [ask Lohix for the link](https://www.lohixsolutions.com/contact-us)
 
 ## Check that it worked
 

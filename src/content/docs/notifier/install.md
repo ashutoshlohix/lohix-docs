@@ -16,8 +16,8 @@ appliesTo: "Notifier 1.3 with Lohix Core 1.4"
 
 Install in this order. For both, choose **Install for Admins Only**.
 
-1. **Lohix Core:** [ask Lohix for the link](https://www.lohixsolutions.com/contact-lohixsolutions-salesforcepartner). Wait until it finishes. Skip this step if you already have it.
-2. **Notifier:** [ask Lohix for the link](https://www.lohixsolutions.com/contact-lohixsolutions-salesforcepartner)
+1. **Lohix Core:** [ask Lohix for the link](https://www.lohixsolutions.com/contact-us). Wait until it finishes. Skip this step if you already have it.
+2. **Notifier:** [ask Lohix for the link](https://www.lohixsolutions.com/contact-us)
 
 ## Check that it worked
 

@@ -8,7 +8,7 @@ appliesTo: "Lohix Core 1.4"
 
 ## Install the package
 
-1. Open the install link for your org: [ask Lohix for the link](https://www.lohixsolutions.com/contact-lohixsolutions-salesforcepartner).
+1. Open the install link for your org: [ask Lohix for the link](https://www.lohixsolutions.com/contact-us).
 2. Log in as a System Administrator.
 3. Choose **Install for Admins Only**. You give other people access later, with permission sets.
 4. Select **Install** and wait until Salesforce says the installation is complete. If it takes a while, Salesforce emails you when it's done.

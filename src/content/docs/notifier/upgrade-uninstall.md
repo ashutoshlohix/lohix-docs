@@ -8,8 +8,8 @@ appliesTo: "Notifier 1.3"
 
 Your rules, recipients, settings and scheduled jobs are kept.
 
-1. Upgrade **Lohix Core** first: [ask Lohix for the link](https://www.lohixsolutions.com/contact-lohixsolutions-salesforcepartner).
-2. Upgrade **Notifier**: [ask Lohix for the link](https://www.lohixsolutions.com/contact-lohixsolutions-salesforcepartner).
+1. Upgrade **Lohix Core** first: [ask Lohix for the link](https://www.lohixsolutions.com/contact-us).
+2. Upgrade **Notifier**: [ask Lohix for the link](https://www.lohixsolutions.com/contact-us).
 3. Open Notifier in a new browser session. Pages that were already open can show the old screens for a while.
 
 **Check that it worked:** **Home** shows a recent last check.

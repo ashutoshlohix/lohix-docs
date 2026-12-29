@@ -8,7 +8,7 @@ appliesTo: "Lohix Core 1.4"
 
 Always upgrade Lohix Core before the apps that use it.
 
-1. Open the install link for the new version: [ask Lohix for the link](https://www.lohixsolutions.com/contact-lohixsolutions-salesforcepartner).
+1. Open the install link for the new version: [ask Lohix for the link](https://www.lohixsolutions.com/contact-us).
 2. Log in as a System Administrator, choose **Install for Admins Only** and start the upgrade.
 3. When it finishes, upgrade [Notifier](/notifier/upgrade-uninstall/) or your other Lohix apps.
 

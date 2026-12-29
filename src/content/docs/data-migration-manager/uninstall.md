@@ -7,7 +7,7 @@ appliesTo: "Data Migration Manager 1.0"
 ## Upgrade
 
 1. Wait until no migration is running.
-2. Open the install link for the new version: [ask Lohix for the link](https://www.lohixsolutions.com/contact-lohixsolutions-salesforcepartner).
+2. Open the install link for the new version: [ask Lohix for the link](https://www.lohixsolutions.com/contact-us).
 3. Log in as a System Administrator, choose **Install for Admins Only** and start the upgrade.
 
 **Check that it worked:** **Setup > Installed Packages** shows the new version number.

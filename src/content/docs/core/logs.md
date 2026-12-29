@@ -32,4 +32,4 @@ By default, warnings and errors are kept for 30 days. A job that runs each night
 
 Send the **Log Number**, **Message** and **Stack Trace**. Remove customer names and other private details first.
 
-[Contact Lohix Solutions](https://www.lohixsolutions.com/contact-lohixsolutions-salesforcepartner)
+[Contact Lohix Solutions](https://www.lohixsolutions.com/contact-us)

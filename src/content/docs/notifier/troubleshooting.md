@@ -32,4 +32,4 @@ appliesTo: "Notifier 1.3"
 
 Look at the [Lohix Logs](/core/logs/) tab. You need the **Lohix Core Admin** permission set to see it.
 
-Still stuck? [Contact Lohix Solutions](https://www.lohixsolutions.com/contact-lohixsolutions-salesforcepartner).
+Still stuck? [Contact Lohix Solutions](https://www.lohixsolutions.com/contact-us).

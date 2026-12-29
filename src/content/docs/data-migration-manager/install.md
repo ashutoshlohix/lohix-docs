@@ -10,7 +10,7 @@ Install it in the **source org**, the one you want to copy data **from**. You do
 
 ## Install the package
 
-1. Open the install link for your org: [ask Lohix for the link](https://www.lohixsolutions.com/contact-lohixsolutions-salesforcepartner).
+1. Open the install link for your org: [ask Lohix for the link](https://www.lohixsolutions.com/contact-us).
 2. Log in as a System Administrator.
 3. Choose **Install for Admins Only**. You give other people access with permission sets.
 4. Select **Install** and wait until Salesforce says the installation is complete.

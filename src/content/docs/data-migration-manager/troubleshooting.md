@@ -50,4 +50,4 @@ Open the session's **Failures** tab to see the reason for each record. Then [fix
 | A field is empty | The field doesn't exist there with the same API name, or the target org user can't edit it |
 | Fewer records than expected | Check **Max master records**. It starts at 10 |
 
-Still stuck? [Contact Lohix Solutions](https://www.lohixsolutions.com/contact-lohixsolutions-salesforcepartner) with the **Session ID** from **Run settings**. Don't send customer data.
+Still stuck? [Contact Lohix Solutions](https://www.lohixsolutions.com/contact-us) with the **Session ID** from **Run settings**. Don't send customer data.

@@ -58,4 +58,4 @@ After 10 failures in a row, Lohix Alerts pauses for 15 minutes. Messages are kep
 
 ## Report a problem
 
-[Contact Lohix Solutions](https://www.lohixsolutions.com/contact-lohixsolutions-salesforcepartner) with the message number and the reason shown in **Delivery Logs**. Leave out webhook addresses and client secrets.
+[Contact Lohix Solutions](https://www.lohixsolutions.com/contact-us) with the message number and the reason shown in **Delivery Logs**. Leave out webhook addresses and client secrets.

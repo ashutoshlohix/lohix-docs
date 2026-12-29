@@ -24,7 +24,7 @@ In the source org, go to **Setup > Named Credentials** and create one that:
 - logs in as the target org user you chose
 - can use the target org's REST API
 
-Need a hand with this step? [Contact Lohix Solutions](https://www.lohixsolutions.com/contact-lohixsolutions-salesforcepartner).
+Need a hand with this step? [Contact Lohix Solutions](https://www.lohixsolutions.com/contact-us).
 
 ## 2. Connect the org
 
