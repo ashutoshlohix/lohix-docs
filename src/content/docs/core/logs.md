@@ -4,7 +4,7 @@ description: "Find out why a Lohix app showed an error."
 appliesTo: "Lohix Core 1.4"
 ---
 
-Notifier records its errors and warnings in one place, the **Lohix Logs** tab.
+Notifier and Lohix Alerts record their errors and warnings in one place, the **Lohix Logs** tab.
 
 **You need:** the **Lohix Core Admin** permission set.
 

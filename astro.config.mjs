@@ -57,6 +57,13 @@ export default defineConfig({
           ['For admins', ['approvals', 'admin-settings', 'uninstall']],
           ['Help', ['troubleshooting', 'data-privacy']],
         ]),
+        group('Lohix Alerts (beta)', 'alerts', [
+          ['Get started', ['overview', 'choose-connection', 'install', 'permissions']],
+          ['Connect Teams', ['connect-a-channel', 'teams-bot']],
+          ['Send messages', ['create-rules', 'templates', 'send-to-teams-button', 'flows']],
+          ['For admins', ['settings', 'uninstall']],
+          ['Help', ['troubleshooting', 'data-privacy']],
+        ]),
         group('Lohix Core', 'core', [
           [null, ['overview', 'install', 'logs', 'banner', 'upgrade-uninstall']],
         ]),

@@ -78,7 +78,7 @@ h1, h2, h3, .site-title, .stuck-title { font-family: 'Sora', var(--__sl-font); l
 .home h1 { margin: 0; max-width: 820px; font-size: clamp(2.1rem, 5vw, 3.5rem); line-height: 1.12; letter-spacing: -0.02em; color: var(--ink); }
 .home-hero p { margin: 1.1rem 0 0; font-size: 1.125rem; color: var(--plum); }
 .home a { color: var(--wine); }
-.home-apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 3rem; padding-block: 4rem; }
+.home-apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 3rem 2.5rem; padding-block: 4rem; }
 .home-app svg { width: 56px; height: 56px; }
 .home-app rect { fill: var(--wine); }
 .home-app path { fill: none; stroke: #fff; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }

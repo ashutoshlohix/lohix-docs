@@ -13,6 +13,7 @@ It has no app of its own in the App Launcher. You install it once, before the fi
 | App | Needs Lohix Core |
 | --- | --- |
 | Notifier | Yes |
+| Lohix Alerts | Yes |
 | Data Migration Manager | No |
 
 ## What it adds to your org

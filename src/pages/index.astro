@@ -6,7 +6,9 @@ const apps = [
     links: [['install', 'Install Notifier'], ['start-monitoring', 'Start monitoring'], ['manage-rules', 'Create and manage rules'], ['user-guide', 'What each alert means']] },
   { name: 'Data Migration Manager', app: 'data-migration-manager', text: 'Copy records from one Salesforce org to another.', icon: 'M14 20H32M22 28H42M14 36H36',
     links: [['connect-a-target-org', 'Connect a target org'], ['what-gets-copied', 'What gets copied'], ['run-a-migration', 'Run a migration'], ['follow-and-fix', 'Follow and fix a migration']] },
-  { name: 'Lohix Core', app: 'core', text: 'The shared base package. Install it before Notifier.', icon: 'M28 13L43 21L28 29L13 21ZM13 31L28 39L43 31',
+  { name: 'Lohix Alerts', beta: true, app: 'alerts', text: 'Send messages from Salesforce to Microsoft Teams.', icon: 'M14 16H42V34H28L20 41V34H14Z',
+    links: [['choose-connection', 'Choose how to connect Teams'], ['connect-a-channel', 'Connect a Teams channel'], ['create-rules', 'Create rules'], ['teams-bot', 'Set up the Teams bot']] },
+  { name: 'Lohix Core', app: 'core', text: 'The shared base package. Install it before Notifier or Lohix Alerts.', icon: 'M28 13L43 21L28 29L13 21ZM13 31L28 39L43 31',
     links: [['install', 'Install Lohix Core'], ['logs', 'Read the logs'], ['banner', 'Add a banner'], ['upgrade-uninstall', 'Upgrade or uninstall']] },
 ];
 const fixes = [
@@ -14,8 +16,8 @@ const fixes = [
   ['/notifier/troubleshooting/#monitoring-needs-attention', 'Notifier monitoring needs attention'],
   ['/data-migration-manager/troubleshooting/#connection-problems', "A target org won't connect"],
   ['/data-migration-manager/troubleshooting/#records-failed', 'Records failed to migrate'],
-  ['/notifier/troubleshooting/#something-is-missing', 'A limit is missing from Notifier'],
-  ['/data-migration-manager/troubleshooting/#something-looks-wrong-in-the-target-org', 'Copied records look wrong'],
+  ['/alerts/troubleshooting/#nothing-is-sent-and-delivery-logs-is-empty', 'Nothing is sent to Teams'],
+  ['/alerts/troubleshooting/#bot-problems', "The Teams bot isn't working"],
 ];
 ---
 
@@ -38,7 +40,7 @@ const fixes = [
       {apps.map((a) => (
         <div class="home-app">
           <svg aria-hidden="true" viewBox="0 0 56 56"><rect width="56" height="56" rx="14" /><path d={a.icon} /></svg>
-          <h2>{a.name}</h2>
+          <h2>{a.name}{a.beta && ' (beta)'}</h2>
           <p>{a.text}</p>
           <ul>{a.links.map(([slug, label]) => <li><a href={`/${a.app}/${slug}/`}>{label}</a></li>)}</ul>
           <a class="all" href={`/${a.app}/overview/`}>All {a.name} guides</a>

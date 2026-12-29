@@ -18,7 +18,7 @@ Always upgrade Lohix Core before the apps that use it.
 
 Uninstalling deletes the logs. You can't uninstall Lohix Core while another Lohix app uses it.
 
-1. Uninstall [Notifier](/notifier/upgrade-uninstall/#uninstall) first, if you have it.
+1. Uninstall [Notifier](/notifier/upgrade-uninstall/#uninstall) and [Lohix Alerts](/alerts/uninstall/) first, if you have them.
 2. Remove the **Lohix Core Admin** and **Lohix Core User** permission sets from everyone.
 3. Remove **Lohix Banner** from any Lightning page, Flow or site page that uses it.
 4. In **Setup > Installed Packages**, uninstall **Lohix Core**.

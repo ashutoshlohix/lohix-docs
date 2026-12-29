@@ -1,6 +1,6 @@
 ---
 title: "Install Lohix Core"
-description: "Install the base package before Notifier."
+description: "Install the base package before Notifier or Lohix Alerts."
 appliesTo: "Lohix Core 1.4"
 ---
 
@@ -21,7 +21,7 @@ In **Setup > Installed Packages**, **Lohix Core** is in the list.
 
 ## Give people access
 
-Nobody needs a Lohix Core permission set to use Notifier.
+Nobody needs a Lohix Core permission set to use Notifier or Lohix Alerts.
 
 Assign **Lohix Core Admin** to anyone who should read the error logs, including System Administrators:
 
@@ -32,3 +32,4 @@ Assign **Lohix Core Admin** to anyone who should read the error logs, including 
 ## Next steps
 
 - [Install Notifier](/notifier/install/)
+- [Install Lohix Alerts](/alerts/install/)
