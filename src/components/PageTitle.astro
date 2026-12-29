@@ -1,0 +1,9 @@
+---
+import Default from '@astrojs/starlight/components/PageTitle.astro';
+const { id, entry } = Astro.locals.starlightRoute;
+const { appliesTo } = entry.data;
+const isHome = id === '';
+---
+
+{!isHome && <Default />}
+{appliesTo && <p class="applies-to">Applies to {appliesTo}</p>}
