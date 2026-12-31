@@ -16,7 +16,13 @@ Open **Notifier** and go to the **Settings** tab.
 | **Spike check** | Checks org limits every 5, 10 or 15 minutes between the main checks, so sudden rises are caught sooner. Off by default. Works only for rules on a single org limit |
 | **Stop monitoring** | Stops all checks, summaries and reports until you start again |
 
-The spike check needs more scheduled jobs. For example, every 5 minutes with hourly checks adds 11 jobs and about 264 async Apex executions a day.
+About the spike check:
+
+- Choose a shorter time than your **Check interval**, or it won't run.
+- It alerts when a limit reaches its warning or critical level, even if **Alert on a sudden rise** is off for the rule. To hear about sudden rises below those levels, [turn that on](/notifier/manage-rules/#early-warnings).
+- It doesn't send reminders. Those come from the main check.
+
+It also needs more scheduled jobs. For example, every 5 minutes with hourly checks adds 11 jobs and about 264 async Apex executions a day.
 
 ## Quiet hours and daily check
 

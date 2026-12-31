@@ -28,6 +28,8 @@ Open **Home** and select **Check now**. Results appear in a minute or two.
 | Scheduled Apex jobs | 6 of the 100 your org allows, plus 1 for Lohix Core |
 | Async Apex executions | About 96 a day, plus a few for the daily clean-up |
 
+The checks don't use any of your API requests.
+
 ## Next step
 
 [Create and manage rules](/notifier/manage-rules/)
