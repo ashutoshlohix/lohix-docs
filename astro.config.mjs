@@ -22,7 +22,7 @@ export default defineConfig({
       title: 'Lohix Docs',
       description: 'Install, set up and use Lohix apps for Salesforce.',
       logo: { src: './src/assets/logo.png', alt: '' },
-      favicon: '/favicon.png',
+      favicon: '/lohix-icon.png',
       head: ALLOW_SEARCH_ENGINES
         ? []
         : [{ tag: 'meta', attrs: { name: 'robots', content: 'noindex' } }],
@@ -37,6 +37,7 @@ export default defineConfig({
       components: {
         ThemeProvider: './src/components/ThemeProvider.astro',
         ThemeSelect: './src/components/Empty.astro',
+        SiteTitle: './src/components/SiteTitle.astro',
         SocialIcons: './src/components/ContactLink.astro',
         PageTitle: './src/components/PageTitle.astro',
         Footer: './src/components/Footer.astro',

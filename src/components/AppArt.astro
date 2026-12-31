@@ -1,0 +1,73 @@
+---
+// The picture at the top of each app card on the home page. Decorative, so it's hidden from screen readers.
+const { app } = Astro.props;
+---
+
+{app === 'notifier' && (
+  <svg class="art" viewBox="0 0 560 230" aria-hidden="true">
+    <rect width="560" height="230" fill="#651f3e" />
+    <path d="M70 176A96 96 0 0 1 262 176" fill="none" stroke="#8a4a66" stroke-width="24" stroke-linecap="round" />
+    <path d="M70 176A96 96 0 0 1 240 114" fill="none" stroke="#fff" stroke-width="24" stroke-linecap="round" />
+    <path class="needle" d="M166 176L218 126" stroke="#d9a9bb" stroke-width="10" stroke-linecap="round" />
+    <circle cx="166" cy="176" r="13" fill="#d9a9bb" />
+    <g class="lift">
+      <rect x="306" y="62" width="214" height="106" rx="16" fill="#fff" />
+      <circle cx="342" cy="98" r="19" fill="#f7f0f2" />
+      <path d="M333 103c3-3 2-6 2-9a7 7 0 0 1 14 0c0 3-1 6 2 9zM340 107a2.5 2.5 0 0 0 4 0" fill="none" stroke="#651f3e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="372" y="95" font-size="18" font-weight="600" fill="#2e0f1d">API requests</text>
+      <text x="372" y="117" font-size="16" fill="#6b5760">Warning level</text>
+      <rect x="326" y="138" width="174" height="9" rx="4.5" fill="#ead7de" />
+      <rect x="326" y="138" width="138" height="9" rx="4.5" fill="#651f3e" />
+    </g>
+  </svg>
+)}
+{app === 'data-migration-manager' && (
+  <svg class="art" viewBox="0 0 560 230" aria-hidden="true">
+    <rect width="560" height="230" fill="#f0dfe5" />
+    <path d="M196 86H364M196 144H364" stroke="#a34d6e" stroke-width="3" stroke-dasharray="3 10" stroke-linecap="round" />
+    <rect x="40" y="36" width="156" height="158" rx="16" fill="#fff" />
+    <text x="60" y="68" font-size="18" font-weight="600" fill="#2e0f1d">Source org</text>
+    <rect x="364" y="36" width="156" height="158" rx="16" fill="#651f3e" />
+    <text x="384" y="68" font-size="18" font-weight="600" fill="#fff">Target org</text>
+    <g font-size="16" fill="#2e0f1d">
+      <rect x="60" y="84" width="116" height="38" rx="9" fill="#f7f0f2" /><text x="74" y="109">Account</text>
+      <rect x="60" y="134" width="116" height="38" rx="9" fill="#f7f0f2" /><text x="74" y="159">Contacts</text>
+    </g>
+    <g font-size="16" fill="#fff">
+      <rect x="384" y="84" width="116" height="38" rx="9" fill="#814662" /><text x="398" y="109">Account</text>
+      <rect x="384" y="134" width="116" height="38" rx="9" fill="none" stroke="#d9a9bb" stroke-width="2" stroke-dasharray="5 6" />
+    </g>
+    <g class="slide"><rect x="222" y="124" width="112" height="40" rx="9" fill="#fff" stroke="#a34d6e" stroke-width="2" /><text x="237" y="150" font-size="16" fill="#2e0f1d">Contacts</text></g>
+  </svg>
+)}
+{app === 'alerts' && (
+  <svg class="art" viewBox="0 0 560 230" aria-hidden="true">
+    <rect width="560" height="230" fill="#f0dfe5" />
+    <rect x="40" y="66" width="166" height="98" rx="16" fill="#651f3e" />
+    <text x="60" y="99" font-size="18" font-weight="600" fill="#fff">Opportunity</text>
+    <rect x="60" y="116" width="82" height="28" rx="14" fill="#d9a9bb" />
+    <text x="101" y="136" font-size="16" font-weight="600" text-anchor="middle" fill="#2e0f1d">Won</text>
+    <path d="M206 115H256M244 103L257 115L244 127" fill="none" stroke="#a34d6e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <g class="lift">
+      <path d="M296 38H504a16 16 0 0 1 16 16V160a16 16 0 0 1-16 16H330L302 200V176H296a16 16 0 0 1-16-16V54a16 16 0 0 1 16-16Z" fill="#fff" />
+      <text x="302" y="72" font-size="16" fill="#6b5760">Sales channel</text>
+      <text x="302" y="101" font-size="18" font-weight="600" fill="#2e0f1d">Opportunity won</text>
+      <rect x="302" y="119" width="176" height="9" rx="4.5" fill="#ead7de" />
+      <rect x="302" y="139" width="118" height="9" rx="4.5" fill="#ead7de" />
+    </g>
+  </svg>
+)}
+{app === 'core' && (
+  <svg class="art" viewBox="0 0 560 230" aria-hidden="true">
+    <rect width="560" height="230" fill="#2e0f1d" />
+    <path d="M280 92L470 146L280 200L90 146Z" fill="#651f3e" />
+    <path d="M90 146L280 200V214L90 160ZM470 146L280 200V214L470 160Z" fill="#4f1730" />
+    <text x="280" y="164" font-size="19" font-weight="600" text-anchor="middle" fill="#fff">Lohix Core</text>
+    <g transform="translate(0 -10)"><g class="lift">
+      <path d="M186 40L282 68L186 96L90 68Z" fill="#fff" /><path d="M90 68L186 96V108L90 80ZM282 68L186 96V108L282 80Z" fill="#d9a9bb" />
+      <text x="186" y="74" font-size="17" font-weight="600" text-anchor="middle" fill="#2e0f1d">Notifier</text>
+      <path d="M374 40L470 68L374 96L278 68Z" fill="#fff" /><path d="M278 68L374 96V108L278 80ZM470 68L374 96V108L470 80Z" fill="#d9a9bb" />
+      <text x="374" y="74" font-size="17" font-weight="600" text-anchor="middle" fill="#2e0f1d">Alerts</text>
+    </g></g>
+  </svg>
+)}

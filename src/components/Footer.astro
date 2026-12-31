@@ -1,15 +1,31 @@
 ---
 import Pagination from '@astrojs/starlight/components/Pagination.astro';
+const site = 'https://www.lohixsolutions.com';
+const columns = [
+  ['App guides', [['/notifier/overview/', 'Notifier'], ['/data-migration-manager/overview/', 'Data Migration Manager'], ['/alerts/overview/', 'Lohix Alerts (beta)'], ['/core/overview/', 'Lohix Core']]],
+  ['Lohix website', [[`${site}/`, 'Home'], [`${site}/apps`, 'Apps'], [`${site}/services`, 'Services'], [`${site}/case-study`, 'Case studies'], [`${site}/blog`, 'Blog'], [`${site}/about-us`, 'About us']]],
+];
 ---
 
 <footer>
   <Pagination />
-  <div class="stuck not-content">
-    <div>
-      <p class="stuck-title">Still stuck?</p>
-      <p>Tell us which app you use and what you see on screen.</p>
+  <div class="foot not-content">
+    <div class="foot-in">
+      <div class="foot-help">
+        <p class="foot-title">Still stuck?</p>
+        <p>Tell us which app you use and what you see on screen.</p>
+        <a class="foot-btn" href={`${site}/contact-us`}>Contact support</a>
+      </div>
+      {columns.map(([title, links]) => (
+        <nav aria-label={title}>
+          <p class="foot-head">{title}</p>
+          <ul>{links.map(([href, label]) => <li><a href={href}>{label}</a></li>)}</ul>
+        </nav>
+      ))}
+      <div class="foot-end">
+        <a class="foot-home" href={site}><img src="/lohix-icon.png" alt="" width="40" height="40" /><span>Go to lohixsolutions.com</span></a>
+        <p>© {new Date().getFullYear()} Lohix Solutions</p>
+      </div>
     </div>
-    <a href="https://www.lohixsolutions.com/contact-us">Contact support</a>
   </div>
-  <p class="legal">Lohix Solutions · <a href="https://www.lohixsolutions.com">lohixsolutions.com</a></p>
 </footer>
