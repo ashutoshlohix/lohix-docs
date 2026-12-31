@@ -1,0 +1,21 @@
+---
+import Default from '@astrojs/starlight/components/Sidebar.astro';
+---
+
+<Default />
+
+{/* Only one app is open at a time. Runs right after the menu, so nothing flickers. */}
+<script is:inline aria-hidden="true">
+  (() => {
+    const apps = [...document.querySelectorAll('#starlight__sidebar ul.top-level > li > details')];
+    const current = apps.find((app) => app.querySelector('[aria-current="page"]'));
+    apps.forEach((app) => {
+      if (current) app.open = app === current;
+      app.name = 'lohix-app'; // the browser closes the others when one with the same name opens
+      app.addEventListener('toggle', () => {
+        // A long menu closing above can push the one just opened off the screen
+        if (app.open) app.querySelector('summary').scrollIntoView({ block: 'nearest' });
+      });
+    });
+  })();
+</script>
