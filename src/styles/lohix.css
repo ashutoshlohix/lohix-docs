@@ -100,6 +100,13 @@ h1, h2, h3, .brand, .foot-title { font-family: 'Sora', var(--__sl-font); letter-
   .foot-help { grid-column: auto; }
 }
 
+/* Search box in the middle of the header. Equal side columns keep it centered on every page */
+@media (min-width: 64rem) {
+  header .header { grid-template-columns: 1fr minmax(0, 28rem) 1fr; }
+  header .header > :last-child { justify-self: end; }
+  header .header site-search, header .header site-search > button { width: 100%; max-width: none; }
+}
+
 /* Home page */
 .home-hero { background: var(--blush); }
 .home-in { max-width: 1200px; margin-inline: auto; padding-inline: 1.5rem; }
