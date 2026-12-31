@@ -2,8 +2,8 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
-// Set to true once the docs are ready to appear in Google and other search engines.
-const ALLOW_SEARCH_ENGINES = false;
+// False hides the docs from Google and other search engines. On since 31 Dec 2026.
+const ALLOW_SEARCH_ENGINES = true;
 
 const group = (label, app, sections) => ({
   label,
